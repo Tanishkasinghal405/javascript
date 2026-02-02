@@ -22,7 +22,7 @@
 
 
 
-let car={
+const car={
     make:"Mahindra",
     model:"Thar"
 };
